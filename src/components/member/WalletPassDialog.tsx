@@ -154,34 +154,34 @@ export function WalletPassDialog({ open, onOpenChange, profile, cardType = 'sogl
               {/* Member Name */}
               <div>
                 <p className="text-[9px] text-slate-400 uppercase font-semibold tracking-wider">Nome do Membro / Member Name</p>
-                <p className="font-display text-base font-bold text-white leading-tight truncate">
+                <p data-card-field="true" className="font-display text-base font-bold text-white leading-snug break-words">
                   {profile.full_name}
                 </p>
               </div>
 
               {/* Grid Details */}
               <div className="grid grid-cols-2 gap-3 pt-1 border-t border-slate-800">
-                <div>
+                <div className="min-w-0">
                   <p className="text-[9px] text-slate-400 uppercase font-semibold tracking-wider">CIM / Member ID</p>
                   <p className="font-mono text-xs font-bold text-amber-400">
                     {profile.cim_number || '-'}
                   </p>
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-[9px] text-slate-400 uppercase font-semibold tracking-wider">Grau / Rank</p>
-                  <p className="text-xs font-semibold text-amber-300 truncate">
+                  <p data-card-field="true" className="text-xs font-semibold text-amber-300 leading-snug break-words">
                     {profile.degree || 'Master Mason'}
                   </p>
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-[9px] text-slate-400 uppercase font-semibold tracking-wider">Loja / Lodge</p>
-                  <p className="text-xs font-semibold text-slate-200 truncate">
+                  <p data-card-field="true" className="text-xs font-semibold text-slate-200 leading-snug break-words">
                     {lodgeName}
                   </p>
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-[9px] text-slate-400 uppercase font-semibold tracking-wider">Oriente / City</p>
-                  <p className="text-xs font-semibold text-slate-200 truncate">
+                  <p data-card-field="true" className="text-xs font-semibold text-slate-200 leading-snug break-words">
                     {orientCity}
                   </p>
                 </div>
